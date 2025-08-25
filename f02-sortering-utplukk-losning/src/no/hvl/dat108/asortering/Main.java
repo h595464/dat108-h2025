@@ -2,9 +2,14 @@ package no.hvl.dat108.asortering;
 
 import java.util.Arrays;
 import java.util.List;
+import java.util.function.Consumer;
 
 public class Main {
-	
+
+	@FunctionalInterface
+		public interface Comparable<T> {
+			int compare(T o1, T o2);
+		}	
 	public static void main(String[] args) {
 		
 		//1. Sortere liste av heltall. OK
